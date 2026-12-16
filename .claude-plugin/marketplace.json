@@ -1,0 +1,22 @@
+{
+  "name": "app-business-kits",
+  "owner": { "name": "App Business OS" },
+  "metadata": {
+    "description": "App Business OS の Developer Kit と Marketing Kit。Skills とリモート MCP の定義だけで、実行ファイルは入っていません。",
+    "version": "0.4.1"
+  },
+  "plugins": [
+    {
+      "name": "app-business-dev",
+      "source": "./plugins/app-business-dev",
+      "description": "アプリのプロジェクト用(Developer Kit)。プロジェクトの接続・アプリ登録、開発・品質・撮影・ビルド・アップロードの報告",
+      "version": "0.4.1"
+    },
+    {
+      "name": "app-business-marketing",
+      "source": "./plugins/app-business-marketing",
+      "description": "マーケティングのプロジェクト用(Marketing Kit)。戦略・施策・素材・効果検証・ナレッジ",
+      "version": "0.4.1"
+    }
+  ]
+}

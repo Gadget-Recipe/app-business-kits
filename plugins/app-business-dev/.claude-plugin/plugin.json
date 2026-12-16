@@ -1,0 +1,7 @@
+{
+  "name": "app-business-dev",
+  "version": "0.4.1",
+  "description": "App Business OS の Developer Kit。アプリのプロジェクトを接続し、開発・品質・リリース準備の結果を報告する",
+  "author": { "name": "App Business OS" },
+  "license": "UNLICENSED"
+}

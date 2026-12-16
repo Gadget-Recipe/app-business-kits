@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "app-business-os": {
+      "type": "http",
+      "url": "${APP_BUSINESS_OS_URL:-https://ops.gadget-recipe.com}/mcp/marketing"
+    }
+  }
+}
